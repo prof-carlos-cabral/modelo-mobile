@@ -5,12 +5,12 @@ export default function App() {
   const [contador, setContador] = useState(0);
 
   return (
-    <SafeAreaView style="{styles.container}">
-      <View style="{styles.card}">
-        <Text style="{styles.titulo}">Aplicativo Mobile Pronto</Text>
-        <Text style="{styles.subtitulo}">Toques registrados: {contador}</Text>
-        <Pressable onPress="{()" style="{styles.botao}"> setContador((c) => c + 1)}>
-          <Text style="{styles.textoBotao}">Incrementar</Text>
+    <SafeAreaView style={styles.container}>
+      <View style={styles.card}>
+        <Text style={styles.titulo}>Aplicativo Mobile Pronto</Text>
+        <Text style={styles.subtitulo}>Toques registrados: {contador}</Text>
+        <Pressable style={styles.botao} onPress={() => setContador((c) => c + 1)}>
+          <Text style={styles.textoBotao}>Incrementar</Text>
         </Pressable>
       </View>
     </SafeAreaView>

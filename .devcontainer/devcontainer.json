@@ -6,8 +6,10 @@
     "memory": "4gb",
     "storage": "32gb"
   },
-  "forwardPorts": [8081],
-  "onCreateCommand": "npm install",
+  "forwardPorts": [
+    8081
+  ],
+  "onCreateCommand": "(command -v locale-gen >/dev/null || (sudo apt-get update && sudo apt-get install -y --no-install-recommends locales)) && sudo sed -i -E \"s/^# *(pt_BR\\.UTF-8)/\\1/\" /etc/locale.gen && sudo locale-gen && npm install",
   "customizations": {
     "vscode": {
       "extensions": [
@@ -16,5 +18,9 @@
         "ms-ceintl.vscode-language-pack-pt-br"
       ]
     }
+  },
+  "containerEnv": {
+    "LANG": "pt_BR.UTF-8",
+    "LC_ALL": "pt_BR.UTF-8"
   }
 }
