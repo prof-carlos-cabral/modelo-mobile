@@ -1,6 +1,6 @@
 {
   "name": "Programação Mobile — React Native e Expo",
-  "image": "[mcr.microsoft.com/devcontainers/javascript-node:24-bookworm](https://mcr.microsoft.com/devcontainers/javascript-node:24-bookworm)",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:26-trixie",
   "hostRequirements": {
     "cpus": 2,
     "memory": "4gb",

@@ -1,6 +1,6 @@
 # Ambiente de Desenvolvimento — Programação Mobile (React Native e Expo)
 
-Repositório modelo com **Node.js 24 LTS**, **TypeScript**, **React Native**, **Expo Web** e **Biome** pré-configurados.
+Repositório modelo com **Node.js 26 LTS**, **TypeScript**, **React Native**, **Expo Web** e **Biome** pré-configurados.
 
 ## 1. Como criar sua cópia
 

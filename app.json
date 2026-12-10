@@ -6,7 +6,8 @@
     "orientation": "portrait",
     "platforms": ["ios", "android", "web"],
     "web": {
-      "bundler": "metro"
+      "bundler": "metro",
+      "output": "static"
     }
   }
 }
